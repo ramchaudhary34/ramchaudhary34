@@ -1,10 +1,10 @@
-<p align="center">
+ <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=1E9BE8&center=true&vCenter=true&width=600&lines=%24+whoami;Ram+Prakash+Chaudhary;React+Native+Developer;Building+apps" alt="Typing animation: Ram Prakash Chaudhary, React Native Developer" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ramtharu99&label=Profile%20views&color=0D2F57&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/Ramtharu99?style=flat&color=1E9BE8&label=Followers" alt="followers" />
+  <img src="https://komarev.com/ghpvc/?username=ramchaudhary34&label=Profile%20views&color=0D2F57&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/ramchaudhary34?style=flat&color=1E9BE8&label=Followers" alt="followers" />
 </p>
 
 ```bash
@@ -96,15 +96,15 @@ $ skills --list
 ## 📊 GitHub stats
 
 ```bash
-$ github-stats --user Ramtharu99
+$ github-stats --user ramchaudhary34
 ```
 
 <p align="center">
-  <a href="https://github.com/Ramtharu99?tab=repositories">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ramtharu99&show_icons=true&hide_border=true&title_color=7ee787&icon_color=1E9BE8&text_color=9da7b3&bg_color=0d1117" alt="Ram's GitHub stats" />
+  <a href="https://github.com/ramchaudhary34?tab=repositories">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=ramchaudhary34&show_icons=true&hide_border=true&title_color=7ee787&icon_color=1E9BE8&text_color=9da7b3&bg_color=0d1117" alt="Ram's GitHub stats" />
   </a>
-  <a href="https://github.com/Ramtharu99?tab=repositories">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramtharu99&layout=compact&hide_border=true&title_color=7ee787&text_color=9da7b3&bg_color=0d1117" alt="Ram's top languages" />
+  <a href="https://github.com/ramchaudhary34?tab=repositories">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramchaudhary34&layout=compact&hide_border=true&title_color=7ee787&text_color=9da7b3&bg_color=0d1117" alt="Ram's top languages" />
   </a>
 </p>
 
@@ -118,7 +118,7 @@ $ contact --email ramtharu532@gmail.com
 
 <p align="center">
   <a href="mailto:ramtharu532@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Ramtharu99"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/ramchaudhary34"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ```bash
