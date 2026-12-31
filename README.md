@@ -119,7 +119,7 @@ $ contact --email ramtharu532@gmail.com
 <p align="center">
   <a href="mailto:ramtharu532@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/ramchaudhary34"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://chaudharyram.com.np"><img src="https://img.shields.io/badge/Portfolio- chaudharyram.com.np-1E9BE8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://chaudharyram.com.np"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-1E9BE8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ```bash
